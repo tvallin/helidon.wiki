@@ -32,3 +32,7 @@ Send a Prompt to the client along with model preferences and system prompt infor
 ## Generic notification handler
 
 Client can send notifications. This feature allows user to handle them.
+
+## Additional notes
+
+* Gracefully close a session: MCP spec does not specify anything for terminating a session.
