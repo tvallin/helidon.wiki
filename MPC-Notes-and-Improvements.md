@@ -11,6 +11,7 @@ To be implemented:
   * Progress
   * Logging
   * Sampling
+  * Roots
   * Generic notifications listener
 
 ## Pagination
