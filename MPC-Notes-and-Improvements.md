@@ -35,4 +35,10 @@ Client can send notifications. This feature allows user to handle them.
 
 ## Additional notes
 
+Work in progress:
+
 * Gracefully close a session: MCP spec does not specify anything for terminating a session.
+* Declarative: Json schema support for complex object.
+* Error propagation and handling in MCP client/server communication. (Some exceptions are thrown and server is hanging, without any information displayed)
+* Code test coverage to several implementation components.
+* Core documentation is written for SE. Needs to be furnished and developed.
