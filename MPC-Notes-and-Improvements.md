@@ -43,3 +43,4 @@ Work in progress:
 * Error propagation and handling in MCP client/server communication. (Some exceptions are thrown and server is hanging, without any information displayed)
 * Code test coverage to several implementation components.
 * Core documentation is written for SE. Needs to be furnished and developed.
+* Implement default auto-completion so the user does not have to implement it himself (not required by the spec, can be disabled).
