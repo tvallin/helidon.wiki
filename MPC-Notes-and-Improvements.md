@@ -2,6 +2,7 @@
 
 My TODO list and ideas:
 
+* CodeGen for JSON schema does not support collection as inputs. (Json array)
 * Error propagation and handling in MCP client/server communication. (Some exceptions are thrown and client is hanging, without any information displayed)
 * Implement default auto-completion so the user does not have to implement it himself (not required by the spec, can be disabled).
 * Implement Helidon MCP client.
